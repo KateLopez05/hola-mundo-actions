@@ -53,6 +53,16 @@ jobs:
           echo "--- Archivos en el repositorio ---"
           ls -la
  
+      - name: "Sobre mi"
+        run: |
+          echo "==========================================="
+          echo "  Nombre:      KATERIN LOPEZ MOROS"
+          echo "  Programa:    INGENIERIA EN SOFTWARE Y DATOS"
+          echo "  Institucion: IU Digital de Antioquia"
+          echo "  Fecha:       $(date)"
+          echo "  Mi primer Action funciona!"
+          echo "==========================================="
+
       - name: "Deploy completado"
         run: |
           echo "==========================================="
